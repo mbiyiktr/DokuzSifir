@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DokuzSifir", "DokuzSifir\DokuzSifir.csproj", "{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Debug|x64.ActiveCfg = Debug|x64
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Debug|x64.Build.0 = Debug|x64
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Release|x64.ActiveCfg = Release|x64
+		{32533C1C-2F1E-4690-92BC-14F7C3F3DE2C}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEC81E86-D267-468F-8D5D-173C1B93C352}
+	EndGlobalSection
+EndGlobal
