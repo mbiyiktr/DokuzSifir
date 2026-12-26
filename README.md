@@ -2,6 +2,8 @@
 
 ![InstagramGraphApi uygulama ekranı](githubimg.png)
 
+[Uygulama videosunu YouTube’da izle](https://youtu.be/7QyjLXQL-7w)
+
 DokuzSifir, Instagram hesabını Windows masaüstünden yönetmek için C#, .NET 9, Windows Forms ve WebView2 ile geliştirdiğim bir uygulamadır.
 
 ## Özellikler
